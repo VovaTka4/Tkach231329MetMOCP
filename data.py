@@ -33,7 +33,7 @@ def prepare_splits(df: pd.DataFrame):
     X = df[FEATURE_COLS].values
     y = df['Volatility'].values
 
-    # разбивка без перемешивания — временной ряд!
+    # разбивка без перемешивания — временной ряд
     split = int(len(X) * TRAIN_RATIO)
     X_train, X_test = X[:split], X[split:]
     y_train, y_test = y[:split], y[split:]

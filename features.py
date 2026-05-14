@@ -34,7 +34,6 @@ def add_features(df: pd.DataFrame) -> pd.DataFrame:
     df['Return_lag1'] = df['Return'].shift(1)  # доходность вчера
     df['Return_lag5'] = df['Return'].shift(5)  # доходность 5 дней назад
 
-    # убираем строки с NaN (появляются из-за rolling и shift)
     df.dropna(inplace=True)
 
     print('Датасет после добавления признаков:', df.shape)
